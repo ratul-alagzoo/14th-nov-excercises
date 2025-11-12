@@ -34,8 +34,6 @@ def b():
         for event_block in all_event_blocks:
             title = event_block.find("h3", attrs={"class": "img-teaser__title"})
             date = event_block.find("li", attrs={"class": "img-teaser__additional-info"})
-            print(title)
-            print(date)
             if date is not None and title is not None:
                 all_events.append(EachEventType(title=title.text.strip(), date=date.text.strip()))
 
